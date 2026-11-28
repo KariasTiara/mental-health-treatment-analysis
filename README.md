@@ -38,7 +38,7 @@ Analyzed whether individuals with a family history of mental illness were more l
 - Project documentation and insights
 
 ## Conclusion
-This project demonstrates beginner-level data analysis skills using Excel, PivotTables, data cleaning techniques, and visualization methods to explore mental health treatment-seeking behavior.
+This project demonstrates how data analysis can provide meaningful insights into mental health treatment-seeking behavior. Using Microsoft Excel, I transformed raw data into organized, interpretable findings through data cleaning, PivotTables, percentage calculations, and visualization. This project reflects my interest in combining data analytics, healthcare, and social work to support evidence-informed decision-making and better understand community mental health needs.
 
 ## Sample Visualization
 
