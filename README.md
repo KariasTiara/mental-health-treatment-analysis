@@ -57,3 +57,10 @@ This project demonstrates beginner-level data analysis skills using Excel, Pivot
 **Modifications:** Cleaned the dataset in Microsoft Excel, removed 2,313 duplicate records, created PivotTables, calculated treatment percentages, and developed visualizations to explore mental health treatment-seeking patterns.
 
 This is an independent educational portfolio project and is not endorsed by the original dataset creator.
+### Key Finding: Family History and Mental Health Treatment
+
+In this dataset, 72.97% of individuals who reported a family history of mental illness also reported seeking mental health treatment, compared with 35.67% of individuals without a family history.
+
+This represents a **37.30 percentage-point difference** between the two groups.
+
+**Interpretation:** Family history was associated with higher rates of reported treatment-seeking in this dataset. However, this finding does not establish that family history causes individuals to seek treatment.
